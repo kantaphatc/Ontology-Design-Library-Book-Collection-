@@ -1,0 +1,4 @@
+# CQ6: Charles Leiserson เขียนหนังสืออะไรบ้าง
+# ประเภท: Reasoning: Inverse
+PREFIX lib: <http://example.org/kku/g02/library#>
+SELECT ?book WHERE { lib:CharlesLeiserson lib:hasWritten ?book } ORDER BY ?book

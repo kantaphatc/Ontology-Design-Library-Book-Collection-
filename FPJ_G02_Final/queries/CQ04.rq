@@ -1,0 +1,9 @@
+# CQ4: IntroToAlgorithms4e จัดพิมพ์โดยใคร อยู่ชั้นวางใด ชั้นที่เท่าไร และห้องสมุดใด
+# ประเภท: Object Property Traversal
+PREFIX lib: <http://example.org/kku/g02/library#>
+SELECT ?publisherName ?shelfCode ?floor ?libraryName WHERE {
+ lib:IntroToAlgorithms4e lib:publishedBy ?publisher ; lib:locatedOn ?shelf .
+ ?publisher lib:publisherName ?publisherName .
+ ?shelf lib:shelfCode ?shelfCode ; lib:floor ?floor ; lib:belongsToLibrary ?library .
+ ?library lib:libraryName ?libraryName .
+} ORDER BY ?libraryName ?floor ?shelfCode

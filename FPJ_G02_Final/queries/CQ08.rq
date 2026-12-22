@@ -1,0 +1,4 @@
+# CQ8: ฉบับใหม่กว่าทั้งหมดของ IntroToAlgorithms2e มีอะไรบ้าง
+# ประเภท: Reasoning: Inverse + Transitive
+PREFIX lib: <http://example.org/kku/g02/library#>
+SELECT ?newer WHERE { lib:IntroToAlgorithms2e lib:hasLaterEdition ?newer } ORDER BY ?newer

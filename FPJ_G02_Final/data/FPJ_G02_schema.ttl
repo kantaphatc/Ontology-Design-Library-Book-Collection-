@@ -1,0 +1,73 @@
+@prefix lib:  <http://example.org/kku/g02/library#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/kku/g02/library> a owl:Ontology ;
+    rdfs:label "Library & Book Collection Ontology"@en .
+
+# ---------- Classes ----------
+lib:Person a owl:Class ; rdfs:label "บุคคล"@th .
+lib:Author a owl:Class ; rdfs:label "ผู้แต่ง"@th ; rdfs:subClassOf lib:Person .
+lib:Translator a owl:Class ; rdfs:label "ผู้แปล"@th ; rdfs:subClassOf lib:Person .
+lib:Editor a owl:Class ; rdfs:label "บรรณาธิการ"@th ; rdfs:subClassOf lib:Person .
+lib:Publication a owl:Class ; rdfs:label "สิ่งพิมพ์"@th .
+lib:Book a owl:Class ; rdfs:label "หนังสือ"@th ; rdfs:subClassOf lib:Publication .
+lib:Textbook a owl:Class ; rdfs:label "ตำราเรียน"@th ; rdfs:subClassOf lib:Book .
+lib:Novel a owl:Class ; rdfs:label "นวนิยาย"@th ; rdfs:subClassOf lib:Book .
+lib:ReferenceBook a owl:Class ; rdfs:label "หนังสืออ้างอิง"@th ; rdfs:subClassOf lib:Book .
+lib:Dictionary a owl:Class ; rdfs:label "พจนานุกรม"@th ; rdfs:subClassOf lib:ReferenceBook .
+lib:Encyclopedia a owl:Class ; rdfs:label "สารานุกรม"@th ; rdfs:subClassOf lib:ReferenceBook .
+lib:TranslatedBook a owl:Class ; rdfs:label "หนังสือแปล"@th ; rdfs:subClassOf lib:Book .
+lib:Journal a owl:Class ; rdfs:label "วารสาร"@th ; rdfs:subClassOf lib:Publication .
+lib:JournalIssue a owl:Class ; rdfs:label "ฉบับวารสาร"@th ; rdfs:subClassOf lib:Publication .
+lib:Publisher a owl:Class ; rdfs:label "สำนักพิมพ์"@th .
+lib:Library a owl:Class ; rdfs:label "ห้องสมุด"@th .
+lib:Shelf a owl:Class ; rdfs:label "ชั้นวาง"@th .
+
+# ---------- Object properties ----------
+lib:writtenBy a owl:ObjectProperty ; rdfs:domain lib:Book ; rdfs:range lib:Author ; owl:inverseOf lib:hasWritten .
+lib:hasWritten a owl:ObjectProperty ; rdfs:domain lib:Author ; rdfs:range lib:Book .
+lib:translatedBy a owl:ObjectProperty ; rdfs:domain lib:Book ; rdfs:range lib:Translator .
+lib:publishedBy a owl:ObjectProperty ; rdfs:domain lib:Publication ; rdfs:range lib:Publisher .
+lib:hasEarlierEdition a owl:ObjectProperty, owl:TransitiveProperty ; rdfs:domain lib:Book ; rdfs:range lib:Book ; owl:inverseOf lib:hasLaterEdition .
+lib:hasLaterEdition a owl:ObjectProperty, owl:TransitiveProperty ; rdfs:domain lib:Book ; rdfs:range lib:Book .
+lib:hasIssue a owl:ObjectProperty ; rdfs:domain lib:Journal ; rdfs:range lib:JournalIssue ; owl:inverseOf lib:issueOf .
+lib:issueOf a owl:ObjectProperty ; rdfs:domain lib:JournalIssue ; rdfs:range lib:Journal .
+lib:editedBy a owl:ObjectProperty ; rdfs:domain lib:Journal ; rdfs:range lib:Editor .
+lib:locatedOn a owl:ObjectProperty ; rdfs:domain lib:Publication ; rdfs:range lib:Shelf .
+lib:belongsToLibrary a owl:ObjectProperty ; rdfs:domain lib:Shelf ; rdfs:range lib:Library .
+lib:hasCoAuthor a owl:ObjectProperty, owl:SymmetricProperty ; rdfs:domain lib:Author ; rdfs:range lib:Author .
+
+# ---------- Datatype properties ----------
+lib:title a owl:DatatypeProperty ; rdfs:domain lib:Publication ; rdfs:range xsd:string .
+lib:language a owl:DatatypeProperty ; rdfs:domain lib:Publication ; rdfs:range xsd:string .
+lib:numberOfCopies a owl:DatatypeProperty ; rdfs:domain lib:Publication ; rdfs:range xsd:integer .
+lib:classificationCode a owl:DatatypeProperty ; rdfs:domain lib:Publication ; rdfs:range xsd:string .
+lib:isbn a owl:DatatypeProperty ; rdfs:domain lib:Book ; rdfs:range xsd:string .
+lib:editionNumber a owl:DatatypeProperty ; rdfs:domain lib:Book ; rdfs:range xsd:integer .
+lib:publicationYear a owl:DatatypeProperty ; rdfs:domain lib:Book ; rdfs:range xsd:integer .
+lib:pageCount a owl:DatatypeProperty ; rdfs:domain lib:Book ; rdfs:range xsd:integer .
+lib:callNumber a owl:DatatypeProperty ; rdfs:domain lib:Book ; rdfs:range xsd:string .
+lib:issn a owl:DatatypeProperty ; rdfs:domain lib:Journal ; rdfs:range xsd:string .
+lib:frequency a owl:DatatypeProperty ; rdfs:domain lib:Journal ; rdfs:range xsd:string .
+lib:startYear a owl:DatatypeProperty ; rdfs:domain lib:Journal ; rdfs:range xsd:integer .
+lib:volume a owl:DatatypeProperty ; rdfs:domain lib:JournalIssue ; rdfs:range xsd:integer .
+lib:issueNumber a owl:DatatypeProperty ; rdfs:domain lib:JournalIssue ; rdfs:range xsd:integer .
+lib:issueDate a owl:DatatypeProperty ; rdfs:domain lib:JournalIssue ; rdfs:range xsd:date .
+lib:fullName a owl:DatatypeProperty ; rdfs:domain lib:Person ; rdfs:range xsd:string .
+lib:birthYear a owl:DatatypeProperty ; rdfs:domain lib:Person ; rdfs:range xsd:integer .
+lib:nationality a owl:DatatypeProperty ; rdfs:domain lib:Person ; rdfs:range xsd:string .
+lib:penName a owl:DatatypeProperty ; rdfs:domain lib:Author ; rdfs:range xsd:string .
+lib:publisherName a owl:DatatypeProperty ; rdfs:domain lib:Publisher ; rdfs:range xsd:string .
+lib:country a owl:DatatypeProperty ; rdfs:domain lib:Publisher ; rdfs:range xsd:string .
+lib:city a owl:DatatypeProperty ; rdfs:domain lib:Publisher ; rdfs:range xsd:string .
+lib:foundedYear a owl:DatatypeProperty ; rdfs:domain lib:Publisher ; rdfs:range xsd:integer .
+lib:website a owl:DatatypeProperty ; rdfs:domain lib:Publisher ; rdfs:range xsd:anyURI .
+lib:libraryName a owl:DatatypeProperty ; rdfs:domain lib:Library ; rdfs:range xsd:string .
+lib:address a owl:DatatypeProperty ; rdfs:domain lib:Library ; rdfs:range xsd:string .
+lib:phoneNumber a owl:DatatypeProperty ; rdfs:domain lib:Library ; rdfs:range xsd:string .
+lib:openingHours a owl:DatatypeProperty ; rdfs:domain lib:Library ; rdfs:range xsd:string .
+lib:shelfCode a owl:DatatypeProperty ; rdfs:domain lib:Shelf ; rdfs:range xsd:string .
+lib:floor a owl:DatatypeProperty ; rdfs:domain lib:Shelf ; rdfs:range xsd:integer .
+lib:zone a owl:DatatypeProperty ; rdfs:domain lib:Shelf ; rdfs:range xsd:string .

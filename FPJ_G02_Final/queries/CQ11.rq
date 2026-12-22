@@ -1,0 +1,7 @@
+# CQ11: ห้องสมุดมีหนังสือทั้งหมดกี่ฉบับพิมพ์ (รวมประเภทย่อยของ Book)
+# ประเภท: Reasoning: subClassOf
+# นับจำนวนฉบับพิมพ์ (resource) ไม่ใช่จำนวนเล่มรวม
+PREFIX lib: <http://example.org/kku/g02/library#>
+SELECT (COUNT(DISTINCT ?book) AS ?total) WHERE {
+ ?book a lib:Book ; lib:locatedOn ?shelf . ?shelf lib:belongsToLibrary lib:KKULibrary .
+}

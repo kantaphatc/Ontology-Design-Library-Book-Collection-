@@ -1,0 +1,4 @@
+# CQ9: ผู้เขียนร่วมของ Charles Leiserson มีใครบ้าง
+# ประเภท: Reasoning: Symmetric
+PREFIX lib: <http://example.org/kku/g02/library#>
+SELECT ?coAuthor WHERE { lib:CharlesLeiserson lib:hasCoAuthor ?coAuthor } ORDER BY ?coAuthor

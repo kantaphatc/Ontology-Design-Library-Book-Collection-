@@ -1,0 +1,7 @@
+# CQ2: หนังสือเล่มใดพิมพ์ตั้งแต่ ค.ศ. 2009 เป็นต้นไป
+# ประเภท: Filter
+PREFIX lib: <http://example.org/kku/g02/library#>
+SELECT ?book ?title ?year WHERE {
+ ?book a lib:Book ; lib:title ?title ; lib:publicationYear ?year ; lib:locatedOn ?shelf .
+ ?shelf lib:belongsToLibrary lib:KKULibrary . FILTER(?year >= 2009)
+} ORDER BY ?year ?book

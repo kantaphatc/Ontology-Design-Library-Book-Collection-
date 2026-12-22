@@ -1,0 +1,2 @@
+# นับ triple ข้อมูล instance ใน default graph (ควรได้ 138)
+SELECT (COUNT(*) AS ?dataTriples) FROM <tag:stardog:api:context:default> WHERE { ?s ?p ?o }

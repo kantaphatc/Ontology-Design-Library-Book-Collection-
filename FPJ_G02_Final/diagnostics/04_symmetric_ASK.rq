@@ -1,0 +1,3 @@
+# ตรวจ Symmetric: CharlesLeiserson hasCoAuthor ThomasCormen (OFF=false, ON=true)
+PREFIX lib: <http://example.org/kku/g02/library#>
+ASK { lib:CharlesLeiserson lib:hasCoAuthor lib:ThomasCormen }

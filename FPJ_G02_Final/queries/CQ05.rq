@@ -1,0 +1,7 @@
+# CQ5: สิ่งพิมพ์ใดอยู่ในหมวด DDC 005 รวมเลขหมู่ย่อย
+# ประเภท: Filter (String)
+PREFIX lib: <http://example.org/kku/g02/library#>
+SELECT ?publication ?title ?ddc WHERE {
+ ?publication a lib:Publication ; lib:title ?title ; lib:classificationCode ?ddc ; lib:locatedOn ?shelf .
+ ?shelf lib:belongsToLibrary lib:KKULibrary . FILTER(STRSTARTS(STR(?ddc), "005"))
+} ORDER BY ?publication

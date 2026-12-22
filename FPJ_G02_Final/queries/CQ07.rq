@@ -1,0 +1,4 @@
+# CQ7: ฉบับก่อนหน้าทั้งหมดของ IntroToAlgorithms4e มีอะไรบ้าง
+# ประเภท: Reasoning: Transitive
+PREFIX lib: <http://example.org/kku/g02/library#>
+SELECT ?older WHERE { lib:IntroToAlgorithms4e lib:hasEarlierEdition ?older } ORDER BY ?older

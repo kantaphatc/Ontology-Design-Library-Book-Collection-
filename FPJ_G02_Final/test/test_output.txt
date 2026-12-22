@@ -1,0 +1,58 @@
+schema 183 triples | instances 138 triples | หลัง reasoning 968 triples
+
+======================================================================
+queries/CQ01.rq  CQ1: ห้องสมุดมีนวนิยายเรื่องใดบ้าง
+  OFF: [('LittlePrinceThai', 'เจ้าชายน้อย')]
+  ON : [('LittlePrinceThai', 'เจ้าชายน้อย')]
+======================================================================
+queries/CQ02.rq  CQ2: หนังสือเล่มใดพิมพ์ตั้งแต่ ค.ศ. 2009 เป็นต้นไป
+  OFF: []
+  ON : [('IntroToAlgorithms3e', 'Introduction to Algorithms', '2009'), ('IntroToAlgorithms4e', 'Introduction to Algorithms', '2022')]
+======================================================================
+queries/CQ03.rq  CQ3: ตำราภาษาอังกฤษที่พิมพ์ตั้งแต่ปี 2009 และห้องสมุดมีมากกว่า 1 เล่ม มีอะไรบ้าง
+  OFF: [('IntroToAlgorithms3e', '2009', '3'), ('IntroToAlgorithms4e', '2022', '5')]
+  ON : [('IntroToAlgorithms3e', '2009', '3'), ('IntroToAlgorithms4e', '2022', '5')]
+======================================================================
+queries/CQ04.rq  CQ4: IntroToAlgorithms4e จัดพิมพ์โดยใคร อยู่ชั้นวางใด ชั้นที่เท่าไร และห้องสมุดใด
+  OFF: [('The MIT Press', 'A1', '3', 'สำนักหอสมุด มหาวิทยาลัยขอนแก่น')]
+  ON : [('The MIT Press', 'A1', '3', 'สำนักหอสมุด มหาวิทยาลัยขอนแก่น')]
+======================================================================
+queries/CQ05.rq  CQ5: สิ่งพิมพ์ใดอยู่ในหมวด DDC 005 รวมเลขหมู่ย่อย
+  OFF: []
+  ON : [('CACM', 'Communications of the ACM', '005.1'), ('CACMVol67No1', 'Communications of the ACM ปีที่ 67 ฉบับที่ 1', '005.1'), ('CACMVol67No2', 'Communications of the ACM ปีที่ 67 ฉบับที่ 2', '005.1'), ('IntroToAlgorithms2e', 'Introduction to Algorithms', '005.1'), ('IntroToAlgorithms3e', 'Introduction to Algorithms', '005.1'), ('IntroToAlgorithms4e', 'Introduction to Algorithms', '005.1')]
+======================================================================
+queries/CQ06.rq  CQ6: Charles Leiserson เขียนหนังสืออะไรบ้าง
+  OFF: []
+  ON : [('IntroToAlgorithms2e',), ('IntroToAlgorithms3e',), ('IntroToAlgorithms4e',)]
+======================================================================
+queries/CQ07.rq  CQ7: ฉบับก่อนหน้าทั้งหมดของ IntroToAlgorithms4e มีอะไรบ้าง
+  OFF: [('IntroToAlgorithms3e',)]
+  ON : [('IntroToAlgorithms2e',), ('IntroToAlgorithms3e',)]
+======================================================================
+queries/CQ08.rq  CQ8: ฉบับใหม่กว่าทั้งหมดของ IntroToAlgorithms2e มีอะไรบ้าง
+  OFF: []
+  ON : [('IntroToAlgorithms3e',), ('IntroToAlgorithms4e',)]
+======================================================================
+queries/CQ09.rq  CQ9: ผู้เขียนร่วมของ Charles Leiserson มีใครบ้าง
+  OFF: []
+  ON : [('ThomasCormen',)]
+======================================================================
+queries/CQ10.rq  CQ10: วารสาร Communications of the ACM มีฉบับใดบ้างในห้องสมุด
+  OFF: []
+  ON : [('CACMVol67No1', 'Communications of the ACM ปีที่ 67 ฉบับที่ 1', '67', '1', '2024-01-01'), ('CACMVol67No2', 'Communications of the ACM ปีที่ 67 ฉบับที่ 2', '67', '2', '2024-02-01')]
+======================================================================
+queries/CQ11.rq  CQ11: ห้องสมุดมีหนังสือทั้งหมดกี่ฉบับพิมพ์ (รวมประเภทย่อยของ Book)
+  OFF: [('0',)]
+  ON : [('4',)]
+======================================================================
+diagnostics/02_inverse_ASK.rq  ตรวจ Inverse: CharlesLeiserson hasWritten IntroToAlgorithms4e (OFF=false, ON=true)
+  OFF: False
+  ON : True
+======================================================================
+diagnostics/03_transitive_ASK.rq  ตรวจ Transitive: IntroToAlgorithms4e hasEarlierEdition IntroToAlgorithms2e (OFF=false, ON=true)
+  OFF: False
+  ON : True
+======================================================================
+diagnostics/04_symmetric_ASK.rq  ตรวจ Symmetric: CharlesLeiserson hasCoAuthor ThomasCormen (OFF=false, ON=true)
+  OFF: False
+  ON : True

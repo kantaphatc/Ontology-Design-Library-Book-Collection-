@@ -1,0 +1,7 @@
+# CQ10: วารสาร Communications of the ACM มีฉบับใดบ้างในห้องสมุด
+# ประเภท: Reasoning: Inverse
+PREFIX lib: <http://example.org/kku/g02/library#>
+SELECT ?issue ?title ?volume ?issueNumber ?issueDate WHERE {
+ ?issue lib:issueOf lib:CACM ; lib:title ?title ; lib:volume ?volume ; lib:issueNumber ?issueNumber ; lib:issueDate ?issueDate ; lib:locatedOn ?shelf .
+ ?shelf lib:belongsToLibrary lib:KKULibrary .
+} ORDER BY ?volume ?issueNumber

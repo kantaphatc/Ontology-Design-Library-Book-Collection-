@@ -1,0 +1,628 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" pages="3">
+  <diagram id="g02-page-2" name="Ontology — Reference Format">
+    <mxGraphModel dx="2449" dy="1138" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" value="" />
+        <mxCell id="1" parent="0" value="" />
+        <mxCell id="Person" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1;fontSize=15;fontStyle=0;fontFamily=Helvetica;" value="Person" vertex="1">
+          <mxGeometry height="61.04" width="150.78" x="618.8" y="1031.8" as="geometry" />
+        </mxCell>
+        <mxCell id="Author" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1;fontSize=15;fontStyle=0;fontFamily=Helvetica;" value="Author" vertex="1">
+          <mxGeometry height="61.04" width="142.51999999999998" x="691.74" y="1407.56" as="geometry" />
+        </mxCell>
+        <mxCell id="Translator" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1;fontSize=15;fontStyle=0;fontFamily=Helvetica;" value="Translator" vertex="1">
+          <mxGeometry height="61.04" width="200.89999999999998" x="977.9" y="1407.56" as="geometry" />
+        </mxCell>
+        <mxCell id="Editor" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1;fontSize=15;fontStyle=0;fontFamily=Helvetica;" value="Editor" vertex="1">
+          <mxGeometry height="61.04" width="129.92" x="382.34000000000003" y="1407.56" as="geometry" />
+        </mxCell>
+        <mxCell id="Publication" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1;fontSize=15;fontStyle=0;fontFamily=Helvetica;" value="Publication" vertex="1">
+          <mxGeometry height="61.04" width="215.6" x="1052.94" y="246.12" as="geometry" />
+        </mxCell>
+        <mxCell id="Book" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1;fontSize=15;fontStyle=0;fontFamily=Helvetica;" value="Book" vertex="1">
+          <mxGeometry height="61.04" width="117.46" x="1102.08" y="638.9599999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="Textbook" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1;fontSize=15;fontStyle=0;fontFamily=Helvetica;" value="Textbook" vertex="1">
+          <mxGeometry height="61.04" width="186.33999999999997" x="1108.6599999999999" y="1134.28" as="geometry" />
+        </mxCell>
+        <mxCell id="Novel" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1;fontSize=15;fontStyle=0;fontFamily=Helvetica;" value="Novel" vertex="1">
+          <mxGeometry height="61.04" width="127.82" x="1385.0199999999998" y="1065.9599999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="ReferenceBook" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1;fontSize=15;fontStyle=0;fontFamily=Helvetica;" value="ReferenceBook" vertex="1">
+          <mxGeometry height="61.04" width="290.92" x="1605.2399999999998" y="1031.8" as="geometry" />
+        </mxCell>
+        <mxCell id="Dictionary" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1;fontSize=15;fontStyle=0;fontFamily=Helvetica;" value="Dictionary" vertex="1">
+          <mxGeometry height="61.04" width="198.79999999999998" x="1500.5199999999998" y="1407.56" as="geometry" />
+        </mxCell>
+        <mxCell id="Encyclopedia" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1;fontSize=15;fontStyle=0;fontFamily=Helvetica;" value="Encyclopedia" vertex="1">
+          <mxGeometry height="61.04" width="255.35999999999999" x="1787.66" y="1407.56" as="geometry" />
+        </mxCell>
+        <mxCell id="TranslatedBook" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1;fontSize=15;fontStyle=0;fontFamily=Helvetica;" value="TranslatedBook" vertex="1">
+          <mxGeometry height="61.04" width="295.12" x="1970" y="1092.84" as="geometry" />
+        </mxCell>
+        <mxCell id="Journal" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1;fontSize=15;fontStyle=0;fontFamily=Helvetica;" value="Journal" vertex="1">
+          <mxGeometry height="61.04" width="154.98" x="579.9999999999999" y="604.8" as="geometry" />
+        </mxCell>
+        <mxCell id="JournalIssue" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1;fontSize=15;fontStyle=0;fontFamily=Helvetica;" value="JournalIssue" vertex="1">
+          <mxGeometry height="61.04" width="244.85999999999999" x="30" y="646.2399999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="Publisher" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1;fontSize=15;fontStyle=0;fontFamily=Helvetica;" value="Publisher" vertex="1">
+          <mxGeometry height="61.04" width="188.43999999999997" x="421.82" y="246.12" as="geometry" />
+        </mxCell>
+        <mxCell id="Library" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1;fontSize=15;fontStyle=0;fontFamily=Helvetica;" value="Library" vertex="1">
+          <mxGeometry height="61.04" width="146.57999999999998" x="2281.16" y="707.28" as="geometry" />
+        </mxCell>
+        <mxCell id="Shelf" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1;fontSize=15;fontStyle=0;fontFamily=Helvetica;" value="Shelf" vertex="1">
+          <mxGeometry height="61.04" width="117.46" x="1884.12" y="707.28" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="Author" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#333333;strokeWidth=1;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" target="Person" value="subClassOf">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="Translator" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#333333;strokeWidth=1;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" target="Person" value="subClassOf">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="Editor" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#333333;strokeWidth=1;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" target="Person" value="subClassOf">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="Publication" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#333333;fontColor=#333333;strokeWidth=1;fontSize=12;labelBackgroundColor=#ffffff;" target="Publisher" value="publishedBy">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="Publication" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#333333;fontColor=#333333;strokeWidth=1;fontSize=12;labelBackgroundColor=#ffffff;" target="Shelf" value="locatedOn">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="Book" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#333333;fontColor=#333333;strokeWidth=1;fontSize=12;labelBackgroundColor=#ffffff;" target="Author" value="writtenBy / hasWritten&lt;br&gt;(Inverse)">
+          <mxGeometry relative="1" x="0.35" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="Book" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#333333;fontColor=#333333;strokeWidth=1;fontSize=12;labelBackgroundColor=#ffffff;" target="Translator" value="translatedBy">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="Book" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#333333;strokeWidth=1;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" target="Publication" value="subClassOf">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="Book" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#333333;fontColor=#333333;strokeWidth=1;fontSize=12;labelBackgroundColor=#ffffff;exitX=1;exitY=0.3;curved=1;edgeStyle=orthogonalEdgeStyle;innerLoopWaypoints=1;" target="Book" value="hasEarlierEdition / hasLaterEdition&lt;br&gt;(Transitive, Inverse)">
+          <mxGeometry relative="1" x="-0.0869" y="40" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1215.5" y="638.97" />
+              <mxPoint x="1310" y="638.97" />
+              <mxPoint x="1310" y="681.53" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="Textbook" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#333333;strokeWidth=1;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" target="Book" value="subClassOf">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="1" source="Novel" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#333333;strokeWidth=1;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" target="Book" value="subClassOf">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" edge="1" parent="1" source="ReferenceBook" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#333333;strokeWidth=1;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" target="Book" value="subClassOf">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" edge="1" parent="1" source="Dictionary" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#333333;strokeWidth=1;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" target="ReferenceBook" value="subClassOf">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e21" edge="1" parent="1" source="Encyclopedia" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#333333;strokeWidth=1;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" target="ReferenceBook" value="subClassOf">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" edge="1" parent="1" source="TranslatedBook" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#333333;strokeWidth=1;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" target="Book" value="subClassOf">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e24" edge="1" parent="1" source="Journal" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#333333;fontColor=#333333;strokeWidth=1;fontSize=12;labelBackgroundColor=#ffffff;" target="Editor" value="editedBy">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e25" edge="1" parent="1" source="Journal" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#333333;strokeWidth=1;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" target="Publication" value="subClassOf">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e26" edge="1" parent="1" source="Journal" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#333333;fontColor=#333333;strokeWidth=1;fontSize=12;labelBackgroundColor=#ffffff;" target="JournalIssue" value="hasIssue / issueOf&lt;br&gt;(Inverse)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e29" edge="1" parent="1" source="JournalIssue" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#333333;strokeWidth=1;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" target="Publication" value="subClassOf">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e36" edge="1" parent="1" source="Shelf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#333333;fontColor=#333333;strokeWidth=1;fontSize=12;labelBackgroundColor=#ffffff;" target="Library" value="belongsToLibrary">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="L_publisherName" datatype="xsd:string" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="3.36" y="150.64" as="geometry" />
+        </mxCell>
+        <mxCell id="e38" edge="1" parent="1" source="Publisher" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_publisherName" value="publisherName">
+          <mxGeometry relative="1" x="0.3" as="geometry" />
+        </mxCell>
+        <mxCell id="L_country" datatype="xsd:string" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="3.36" y="201.04" as="geometry" />
+        </mxCell>
+        <mxCell id="e39" edge="1" parent="1" source="Publisher" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_country" value="country">
+          <mxGeometry relative="1" x="0.3" as="geometry" />
+        </mxCell>
+        <mxCell id="L_city" datatype="xsd:string" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="3.36" y="251.43999999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="e40" edge="1" parent="1" source="Publisher" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_city" value="city">
+          <mxGeometry relative="1" x="0.3" as="geometry" />
+        </mxCell>
+        <mxCell id="L_foundedYear" datatype="xsd:integer" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="3.36" y="301.84" as="geometry" />
+        </mxCell>
+        <mxCell id="e41" edge="1" parent="1" source="Publisher" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_foundedYear" value="foundedYear">
+          <mxGeometry relative="1" x="0.3" as="geometry" />
+        </mxCell>
+        <mxCell id="L_website" datatype="xsd:anyURI" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="3.36" y="352.23999999999995" as="geometry" />
+        </mxCell>
+        <mxCell id="e42" edge="1" parent="1" source="Publisher" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_website" value="website">
+          <mxGeometry relative="1" x="0.3" as="geometry" />
+        </mxCell>
+        <mxCell id="L_title" datatype="xsd:string" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="964.74" y="39.199999999999996" as="geometry" />
+        </mxCell>
+        <mxCell id="e43" edge="1" parent="1" source="Publication" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_title" value="title">
+          <mxGeometry relative="1" x="0.55" as="geometry" />
+        </mxCell>
+        <mxCell id="L_language" datatype="xsd:string" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="1101.94" y="39.199999999999996" as="geometry" />
+        </mxCell>
+        <mxCell id="e44" edge="1" parent="1" source="Publication" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_language" value="language">
+          <mxGeometry relative="1" x="0.55" as="geometry" />
+        </mxCell>
+        <mxCell id="L_numberOfCopies" datatype="xsd:integer" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="1239.1399999999999" y="39.199999999999996" as="geometry" />
+        </mxCell>
+        <mxCell id="e45" edge="1" parent="1" source="Publication" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_numberOfCopies" value="numberOfCopies">
+          <mxGeometry relative="1" x="0.55" as="geometry" />
+        </mxCell>
+        <mxCell id="e70" edge="1" parent="1" source="Publication" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_classificationCode" value="classificationCode">
+          <mxGeometry relative="1" x="0.6" as="geometry" />
+        </mxCell>
+        <mxCell id="L_classificationCode" datatype="xsd:string" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="1376.34" y="39.199999999999996" as="geometry" />
+        </mxCell>
+        <mxCell id="e71" edge="1" parent="1" source="Author" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#333333;fontColor=#333333;strokeWidth=1;fontSize=12;labelBackgroundColor=#ffffff;exitX=1;exitY=0.3;curved=1;edgeStyle=orthogonalEdgeStyle;innerLoopWaypoints=1;exitX=0;exitY=0.3;entryX=0.15;entryY=0.95;" target="Author" value="hasCoAuthor&lt;br&gt;(Symmetric)">
+          <mxGeometry relative="1" x="-0.0869" y="40" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="695.74" y="1407.56" />
+              <mxPoint x="597.24" y="1407.56" />
+              <mxPoint x="597.24" y="1450.13" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L_volume" datatype="xsd:integer" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="-147.7" y="910.28" as="geometry" />
+        </mxCell>
+        <mxCell id="e48" edge="1" parent="1" source="JournalIssue" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_volume" value="volume">
+          <mxGeometry relative="1" x="0.55" as="geometry" />
+        </mxCell>
+        <mxCell id="L_issueNumber" datatype="xsd:integer" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="-10.5" y="910.28" as="geometry" />
+        </mxCell>
+        <mxCell id="e49" edge="1" parent="1" source="JournalIssue" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_issueNumber" value="issueNumber">
+          <mxGeometry relative="1" x="0.55" as="geometry" />
+        </mxCell>
+        <mxCell id="L_issueDate" datatype="xsd:date" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="126.69999999999999" y="910.28" as="geometry" />
+        </mxCell>
+        <mxCell id="e50" edge="1" parent="1" source="JournalIssue" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_issueDate" value="issueDate">
+          <mxGeometry relative="1" x="0.55" as="geometry" />
+        </mxCell>
+        <mxCell id="L_issn" datatype="xsd:string" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="287.84" y="824.4599999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="e51" edge="1" parent="1" source="Journal" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_issn" value="issn">
+          <mxGeometry relative="1" x="0.3" as="geometry" />
+        </mxCell>
+        <mxCell id="L_frequency" datatype="xsd:string" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="287.84" y="874.8599999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="e52" edge="1" parent="1" source="Journal" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_frequency" value="frequency">
+          <mxGeometry relative="1" x="0.3" as="geometry" />
+        </mxCell>
+        <mxCell id="L_startYear" datatype="xsd:integer" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="287.84" y="925.2599999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="e53" edge="1" parent="1" source="Journal" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_startYear" value="startYear">
+          <mxGeometry relative="1" x="0.3" as="geometry" />
+        </mxCell>
+        <mxCell id="L_isbn" datatype="xsd:string" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="800.38" y="791.14" as="geometry" />
+        </mxCell>
+        <mxCell id="e54" edge="1" parent="1" source="Book" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_isbn" value="isbn">
+          <mxGeometry relative="1" x="0.3" as="geometry" />
+        </mxCell>
+        <mxCell id="L_editionNumber" datatype="xsd:integer" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="800.38" y="841.54" as="geometry" />
+        </mxCell>
+        <mxCell id="e55" edge="1" parent="1" source="Book" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_editionNumber" value="editionNumber">
+          <mxGeometry relative="1" x="0.3" as="geometry" />
+        </mxCell>
+        <mxCell id="L_publicationYear" datatype="xsd:integer" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="800.38" y="891.9399999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="e56" edge="1" parent="1" source="Book" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_publicationYear" value="publicationYear">
+          <mxGeometry relative="1" x="0.3" as="geometry" />
+        </mxCell>
+        <mxCell id="L_pageCount" datatype="xsd:integer" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="800.38" y="942.3399999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="e57" edge="1" parent="1" source="Book" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_pageCount" value="pageCount">
+          <mxGeometry relative="1" x="0.3" as="geometry" />
+        </mxCell>
+        <mxCell id="L_callNumber" datatype="xsd:string" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="800.38" y="992.74" as="geometry" />
+        </mxCell>
+        <mxCell id="e58" edge="1" parent="1" source="Book" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_callNumber" value="callNumber">
+          <mxGeometry relative="1" x="0.3" as="geometry" />
+        </mxCell>
+        <mxCell id="L_shelfCode" datatype="xsd:string" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="1746.78" y="910.28" as="geometry" />
+        </mxCell>
+        <mxCell id="e59" edge="1" parent="1" source="Shelf" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_shelfCode" value="shelfCode">
+          <mxGeometry relative="1" x="0.55" as="geometry" />
+        </mxCell>
+        <mxCell id="L_floor" datatype="xsd:integer" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="1883.98" y="910.28" as="geometry" />
+        </mxCell>
+        <mxCell id="e60" edge="1" parent="1" source="Shelf" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_floor" value="floor">
+          <mxGeometry relative="1" x="0.55" as="geometry" />
+        </mxCell>
+        <mxCell id="L_zone" datatype="xsd:string" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="2021.1799999999998" y="910.28" as="geometry" />
+        </mxCell>
+        <mxCell id="e61" edge="1" parent="1" source="Shelf" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_zone" value="zone">
+          <mxGeometry relative="1" x="0.55" as="geometry" />
+        </mxCell>
+        <mxCell id="L_libraryName" datatype="xsd:string" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="2089.9199999999996" y="1004.3599999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="e62" edge="1" parent="1" source="Library" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_libraryName" value="libraryName">
+          <mxGeometry relative="1" x="0.55" as="geometry" />
+        </mxCell>
+        <mxCell id="L_address" datatype="xsd:string" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="2227.12" y="1004.3599999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="e63" edge="1" parent="1" source="Library" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_address" value="address">
+          <mxGeometry relative="1" x="0.55" as="geometry" />
+        </mxCell>
+        <mxCell id="L_phoneNumber" datatype="xsd:string" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="2364.3199999999997" y="1004.3599999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="e64" edge="1" parent="1" source="Library" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_phoneNumber" value="phoneNumber">
+          <mxGeometry relative="1" x="0.55" as="geometry" />
+        </mxCell>
+        <mxCell id="L_openingHours" datatype="xsd:string" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="2501.52" y="1004.3599999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="e65" edge="1" parent="1" source="Library" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_openingHours" value="openingHours">
+          <mxGeometry relative="1" x="0.55" as="geometry" />
+        </mxCell>
+        <mxCell id="L_fullName" datatype="xsd:string" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="300.86" y="1089.1999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="e66" edge="1" parent="1" source="Person" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_fullName" value="fullName">
+          <mxGeometry relative="1" x="0.3" as="geometry" />
+        </mxCell>
+        <mxCell id="L_birthYear" datatype="xsd:integer" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="300.86" y="1139.6" as="geometry" />
+        </mxCell>
+        <mxCell id="e67" edge="1" parent="1" source="Person" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_birthYear" value="birthYear">
+          <mxGeometry relative="1" x="0.3" as="geometry" />
+        </mxCell>
+        <mxCell id="L_nationality" datatype="xsd:string" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="300.86" y="1190" as="geometry" />
+        </mxCell>
+        <mxCell id="e68" edge="1" parent="1" source="Person" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_nationality" value="nationality">
+          <mxGeometry relative="1" x="0.3" as="geometry" />
+        </mxCell>
+        <mxCell id="L_penName" datatype="xsd:string" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcc00;strokeColor=#666666;strokeWidth=1;fontFamily=Helvetica;fontSize=14;fontStyle=1;" value="Literal" vertex="1">
+          <mxGeometry height="30.799999999999997" width="117.6" x="704.1999999999999" y="1610.56" as="geometry" />
+        </mxCell>
+        <mxCell id="e69" edge="1" parent="1" source="Author" style="endArrow=classic;endFill=1;html=1;strokeColor=#333333;strokeWidth=1;fontSize=12;fontStyle=2;labelBackgroundColor=#ffffff;" target="L_penName" value="penName">
+          <mxGeometry relative="1" x="0.55" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="g02-page-1" name="Schema Level">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" math="0" shadow="0">
+      <root>
+        <mxCell id="0" value="" />
+        <mxCell id="1" parent="0" value="" />
+        <mxCell id="Person" value="Person" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.5;fontSize=16;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="442.0" y="737.0" width="107.7" height="43.6" as="geometry" />
+        </mxCell>
+        <mxCell id="Author" value="Author" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.5;fontSize=16;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="494.1" y="1005.4" width="101.8" height="43.6" as="geometry" />
+        </mxCell>
+        <mxCell id="Translator" value="Translator" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.5;fontSize=16;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="698.5" y="1005.4" width="143.5" height="43.6" as="geometry" />
+        </mxCell>
+        <mxCell id="Editor" value="Editor" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.5;fontSize=16;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="273.1" y="1005.4" width="92.8" height="43.6" as="geometry" />
+        </mxCell>
+        <mxCell id="Publication" value="Publication" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=16;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="752.1" y="175.8" width="154.0" height="43.6" as="geometry" />
+        </mxCell>
+        <mxCell id="Book" value="Book" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=16;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="787.2" y="456.4" width="83.9" height="43.6" as="geometry" />
+        </mxCell>
+        <mxCell id="Textbook" value="Textbook" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=16;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="791.9" y="810.2" width="133.1" height="43.6" as="geometry" />
+        </mxCell>
+        <mxCell id="Novel" value="Novel" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=16;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="989.3" y="761.4" width="91.3" height="43.6" as="geometry" />
+        </mxCell>
+        <mxCell id="ReferenceBook" value="ReferenceBook" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=16;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="1146.6" y="737.0" width="207.8" height="43.6" as="geometry" />
+        </mxCell>
+        <mxCell id="Dictionary" value="Dictionary" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=16;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="1071.8" y="1005.4" width="142.0" height="43.6" as="geometry" />
+        </mxCell>
+        <mxCell id="Encyclopedia" value="Encyclopedia" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=16;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="1276.9" y="1005.4" width="182.4" height="43.6" as="geometry" />
+        </mxCell>
+        <mxCell id="TranslatedBook" value="TranslatedBook" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=16;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="1419.5" y="737.0" width="210.8" height="43.6" as="geometry" />
+        </mxCell>
+        <mxCell id="Journal" value="Journal" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=16;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="401.4" y="432.0" width="110.7" height="43.6" as="geometry" />
+        </mxCell>
+        <mxCell id="JournalIssue" value="JournalIssue" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=16;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="6.7" y="456.4" width="174.9" height="43.6" as="geometry" />
+        </mxCell>
+        <mxCell id="Publisher" value="Publisher" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.5;fontSize=16;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="301.3" y="175.8" width="134.6" height="43.6" as="geometry" />
+        </mxCell>
+        <mxCell id="Library" value="Library" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontSize=16;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="1629.4" y="505.2" width="104.7" height="43.6" as="geometry" />
+        </mxCell>
+        <mxCell id="Shelf" value="Shelf" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontSize=16;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="1345.8" y="505.2" width="83.9" height="43.6" as="geometry" />
+        </mxCell>
+        <mxCell id="P_Publisher" value="&lt;b&gt;Datatype Properties&lt;/b&gt;&lt;br&gt;publisherName : xsd:string&lt;br&gt;country : xsd:string&lt;br&gt;city : xsd:string&lt;br&gt;foundedYear : xsd:integer&lt;br&gt;website : xsd:anyURI" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFE680;strokeColor=#B38F00;align=left;verticalAlign=top;spacingLeft=4;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="2.4" y="139.6" width="164.0" height="116.0" as="geometry" />
+        </mxCell>
+        <mxCell id="P_Publication" value="&lt;b&gt;Datatype Properties&lt;/b&gt;&lt;br&gt;title : xsd:string&lt;br&gt;language : xsd:string&lt;br&gt;numberOfCopies : xsd:integer&lt;br&gt;classificationCode : xsd:string" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFE680;strokeColor=#B38F00;align=left;verticalAlign=top;spacingLeft=4;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="743.6" y="0.0" width="171.0" height="97.0" as="geometry" />
+        </mxCell>
+        <mxCell id="P_JournalIssue" value="&lt;b&gt;Datatype Properties&lt;/b&gt;&lt;br&gt;volume : xsd:integer&lt;br&gt;issueNumber : xsd:integer&lt;br&gt;issueDate : xsd:date" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFE680;strokeColor=#B38F00;align=left;verticalAlign=top;spacingLeft=4;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="0.0" y="622.2" width="149.0" height="78.0" as="geometry" />
+        </mxCell>
+        <mxCell id="P_Journal" value="&lt;b&gt;Datatype Properties&lt;/b&gt;&lt;br&gt;issn : xsd:string&lt;br&gt;frequency : xsd:string&lt;br&gt;startYear : xsd:integer" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFE680;strokeColor=#B38F00;align=left;verticalAlign=top;spacingLeft=4;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="205.6" y="603.9" width="130.0" height="78.0" as="geometry" />
+        </mxCell>
+        <mxCell id="P_Book" value="&lt;b&gt;Datatype Properties&lt;/b&gt;&lt;br&gt;isbn : xsd:string&lt;br&gt;editionNumber : xsd:integer&lt;br&gt;publicationYear : xsd:integer&lt;br&gt;pageCount : xsd:integer&lt;br&gt;callNumber : xsd:string" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFE680;strokeColor=#B38F00;align=left;verticalAlign=top;spacingLeft=4;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="571.7" y="597.1" width="162.0" height="116.0" as="geometry" />
+        </mxCell>
+        <mxCell id="P_Shelf" value="&lt;b&gt;Datatype Properties&lt;/b&gt;&lt;br&gt;shelfCode : xsd:string&lt;br&gt;floor : xsd:integer&lt;br&gt;zone : xsd:string" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFE680;strokeColor=#B38F00;align=left;verticalAlign=top;spacingLeft=4;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1322.2" y="622.2" width="131.0" height="78.0" as="geometry" />
+        </mxCell>
+        <mxCell id="P_Library" value="&lt;b&gt;Datatype Properties&lt;/b&gt;&lt;br&gt;libraryName : xsd:string&lt;br&gt;address : xsd:string&lt;br&gt;phoneNumber : xsd:string&lt;br&gt;openingHours : xsd:string" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFE680;strokeColor=#B38F00;align=left;verticalAlign=top;spacingLeft=4;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1608.3" y="624.9" width="147.0" height="97.0" as="geometry" />
+        </mxCell>
+        <mxCell id="P_Person" value="&lt;b&gt;Datatype Properties&lt;/b&gt;&lt;br&gt;fullName : xsd:string&lt;br&gt;birthYear : xsd:integer&lt;br&gt;nationality : xsd:string" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFE680;strokeColor=#B38F00;align=left;verticalAlign=top;spacingLeft=4;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="214.9" y="793.0" width="131.0" height="78.0" as="geometry" />
+        </mxCell>
+        <mxCell id="P_Author" value="&lt;b&gt;Datatype Properties&lt;/b&gt;&lt;br&gt;penName : xsd:string" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFE680;strokeColor=#B38F00;align=left;verticalAlign=top;spacingLeft=4;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="484.4" y="1141.4" width="121.0" height="40.0" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" style="endArrow=none;html=1;dashed=1;dashPattern=1 3;strokeColor=#B38F00;strokeWidth=1.2;" edge="1" parent="1" source="Person" target="P_Person">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="Author" target="Person">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="" style="endArrow=none;html=1;dashed=1;dashPattern=1 3;strokeColor=#B38F00;strokeWidth=1.2;" edge="1" parent="1" source="Author" target="P_Author">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="Translator" target="Person">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="Editor" target="Person">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="publishedBy" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#1F4E9A;fontColor=#1F4E9A;strokeWidth=1.3;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="Publication" target="Publisher">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" value="locatedOn" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#1F4E9A;fontColor=#1F4E9A;strokeWidth=1.3;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="Publication" target="Shelf">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" value="" style="endArrow=none;html=1;dashed=1;dashPattern=1 3;strokeColor=#B38F00;strokeWidth=1.2;" edge="1" parent="1" source="Publication" target="P_Publication">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="writtenBy / hasWritten&lt;br&gt;(Inverse)" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#1F4E9A;fontColor=#1F4E9A;strokeWidth=1.3;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="Book" target="Author">
+          <mxGeometry x="0.35" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" value="translatedBy" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#1F4E9A;fontColor=#1F4E9A;strokeWidth=1.3;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="Book" target="Translator">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="Book" target="Publication">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" value="hasEarlierEdition / hasLaterEdition&lt;br&gt;(Transitive, Inverse)" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#1F4E9A;fontColor=#1F4E9A;strokeWidth=1.3;fontSize=12;labelBackgroundColor=#ffffff;exitX=1;exitY=0.3;entryX=0.85;entryY=0.95;curved=1;" edge="1" parent="1" source="Book" target="Book">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="908.8" y="493.4" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16" value="" style="endArrow=none;html=1;dashed=1;dashPattern=1 3;strokeColor=#B38F00;strokeWidth=1.2;" edge="1" parent="1" source="Book" target="P_Book">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="Textbook" target="Book">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="Novel" target="Book">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="ReferenceBook" target="Book">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="Dictionary" target="ReferenceBook">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e21" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="Encyclopedia" target="ReferenceBook">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="TranslatedBook" target="Book">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1319.0" y="703.4" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e24" value="editedBy" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#1F4E9A;fontColor=#1F4E9A;strokeWidth=1.3;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="Journal" target="Editor">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e25" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="Journal" target="Publication">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e26" value="hasIssue / issueOf&lt;br&gt;(Inverse)" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#1F4E9A;fontColor=#1F4E9A;strokeWidth=1.3;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="Journal" target="JournalIssue">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e28" value="" style="endArrow=none;html=1;dashed=1;dashPattern=1 3;strokeColor=#B38F00;strokeWidth=1.2;" edge="1" parent="1" source="Journal" target="P_Journal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e29" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="JournalIssue" target="Publication">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e30" value="" style="endArrow=none;html=1;dashed=1;dashPattern=1 3;strokeColor=#B38F00;strokeWidth=1.2;" edge="1" parent="1" source="JournalIssue" target="P_JournalIssue">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e31" value="" style="endArrow=none;html=1;dashed=1;dashPattern=1 3;strokeColor=#B38F00;strokeWidth=1.2;" edge="1" parent="1" source="Publisher" target="P_Publisher">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e35" value="" style="endArrow=none;html=1;dashed=1;dashPattern=1 3;strokeColor=#B38F00;strokeWidth=1.2;" edge="1" parent="1" source="Library" target="P_Library">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e36" value="belongsToLibrary" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#1F4E9A;fontColor=#1F4E9A;strokeWidth=1.3;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="Shelf" target="Library">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e37" value="" style="endArrow=none;html=1;dashed=1;dashPattern=1 3;strokeColor=#B38F00;strokeWidth=1.2;" edge="1" parent="1" source="Shelf" target="P_Shelf">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e38" value="hasCoAuthor&lt;br&gt;(Symmetric)" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#1F4E9A;fontColor=#1F4E9A;strokeWidth=1.3;fontSize=12;labelBackgroundColor=#ffffff;exitX=0;exitY=0.3;entryX=0.15;entryY=0.95;curved=1;" edge="1" parent="1" source="Author" target="Author">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="456.4" y="1042.4" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="g02-page-3" name="Class Hierarchy">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" math="0" shadow="0">
+      <root>
+        <mxCell id="0" value="" />
+        <mxCell id="1" parent="0" value="" />
+        <mxCell id="Thing" value="owl:Thing" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=15;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="967.8" y="-0.0" width="113.4" height="36.8" as="geometry" />
+        </mxCell>
+        <mxCell id="Person" value="&lt;b&gt;Person&lt;/b&gt;&lt;br&gt;บุคคล" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.5;fontSize=14;fontStyle=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="256.0" y="84.8" width="106.8" height="56.0" as="geometry" />
+        </mxCell>
+        <mxCell id="Author" value="&lt;b&gt;Author&lt;/b&gt;&lt;br&gt;ผู้แต่ง" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.5;fontSize=14;fontStyle=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="0.0" y="188.8" width="140.9" height="56.0" as="geometry" />
+        </mxCell>
+        <mxCell id="Translator" value="&lt;b&gt;Translator&lt;/b&gt;&lt;br&gt;ผู้แปล" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.5;fontSize=14;fontStyle=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="154.0" y="188.8" width="128.8" height="56.0" as="geometry" />
+        </mxCell>
+        <mxCell id="Editor" value="&lt;b&gt;Editor&lt;/b&gt;&lt;br&gt;บรรณาธิการ" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.5;fontSize=14;fontStyle=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="296.0" y="188.8" width="206.9" height="56.0" as="geometry" />
+        </mxCell>
+        <mxCell id="Publication" value="&lt;b&gt;Publication&lt;/b&gt;&lt;br&gt;สิ่งพิมพ์" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=14;fontStyle=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="624.2" y="84.8" width="170.6" height="56.0" as="geometry" />
+        </mxCell>
+        <mxCell id="Book" value="&lt;b&gt;Book&lt;/b&gt;&lt;br&gt;หนังสือ" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=14;fontStyle=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="515.5" y="188.8" width="147.9" height="56.0" as="geometry" />
+        </mxCell>
+        <mxCell id="Textbook" value="&lt;b&gt;Textbook&lt;/b&gt;&lt;br&gt;ตำราเรียน" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=14;fontStyle=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="230.6" y="296.8" width="193.8" height="56.0" as="geometry" />
+        </mxCell>
+        <mxCell id="Novel" value="&lt;b&gt;Novel&lt;/b&gt;&lt;br&gt;นวนิยาย" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=14;fontStyle=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="437.8" y="296.8" width="155.3" height="56.0" as="geometry" />
+        </mxCell>
+        <mxCell id="ReferenceBook" value="&lt;b&gt;ReferenceBook&lt;/b&gt;&lt;br&gt;หนังสืออ้างอิง" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=14;fontStyle=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="605.7" y="296.8" width="265.5" height="56.0" as="geometry" />
+        </mxCell>
+        <mxCell id="Dictionary" value="&lt;b&gt;Dictionary&lt;/b&gt;&lt;br&gt;พจนานุกรม" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=14;fontStyle=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="553.9" y="404.8" width="175.0" height="56.0" as="geometry" />
+        </mxCell>
+        <mxCell id="Encyclopedia" value="&lt;b&gt;Encyclopedia&lt;/b&gt;&lt;br&gt;สารานุกรม" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=14;fontStyle=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="741.9" y="404.8" width="187.1" height="56.0" as="geometry" />
+        </mxCell>
+        <mxCell id="TranslatedBook" value="&lt;b&gt;TranslatedBook&lt;/b&gt;&lt;br&gt;หนังสือแปล" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=14;fontStyle=0;fontFamily=Helvetica;double=1;" vertex="1" parent="1">
+          <mxGeometry x="884.6" y="292.8" width="209.7" height="64.0" as="geometry" />
+        </mxCell>
+        <mxCell id="Journal" value="&lt;b&gt;Journal&lt;/b&gt;&lt;br&gt;วารสาร" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=14;fontStyle=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="676.2" y="188.8" width="146.4" height="56.0" as="geometry" />
+        </mxCell>
+        <mxCell id="JournalIssue" value="&lt;b&gt;JournalIssue&lt;/b&gt;&lt;br&gt;ฉบับวารสาร" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=14;fontStyle=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="835.7" y="188.8" width="213.5" height="56.0" as="geometry" />
+        </mxCell>
+        <mxCell id="Publisher" value="&lt;b&gt;Publisher&lt;/b&gt;&lt;br&gt;สำนักพิมพ์" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.5;fontSize=14;fontStyle=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="808.1" y="84.8" width="194.8" height="56.0" as="geometry" />
+        </mxCell>
+        <mxCell id="Library" value="&lt;b&gt;Library&lt;/b&gt;&lt;br&gt;ห้องสมุด" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontSize=14;fontStyle=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="1284.3" y="84.8" width="158.5" height="56.0" as="geometry" />
+        </mxCell>
+        <mxCell id="Shelf" value="&lt;b&gt;Shelf&lt;/b&gt;&lt;br&gt;ชั้นวาง" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontSize=14;fontStyle=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="1455.5" y="84.8" width="151.9" height="56.0" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="Person" target="Thing">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="Author" target="Person">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="Translator" target="Person">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="Editor" target="Person">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="Publication" target="Thing">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="Book" target="Publication">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="Textbook" target="Book">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="Novel" target="Book">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="ReferenceBook" target="Book">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="Dictionary" target="ReferenceBook">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="Encyclopedia" target="ReferenceBook">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="TranslatedBook" target="Book">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="Journal" target="Publication">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="JournalIssue" target="Publication">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="Publisher" target="Thing">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="Library" target="Thing">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" value="subClassOf" style="endArrow=classic;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="Shelf" target="Thing">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  </mxfile>

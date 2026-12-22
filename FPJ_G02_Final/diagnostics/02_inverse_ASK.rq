@@ -1,0 +1,3 @@
+# ตรวจ Inverse: CharlesLeiserson hasWritten IntroToAlgorithms4e (OFF=false, ON=true)
+PREFIX lib: <http://example.org/kku/g02/library#>
+ASK { lib:CharlesLeiserson lib:hasWritten lib:IntroToAlgorithms4e }

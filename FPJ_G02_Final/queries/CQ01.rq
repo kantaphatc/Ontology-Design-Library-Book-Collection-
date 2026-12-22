@@ -1,0 +1,7 @@
+# CQ1: ห้องสมุดมีนวนิยายเรื่องใดบ้าง
+# ประเภท: Basic Query
+PREFIX lib: <http://example.org/kku/g02/library#>
+SELECT ?novel ?title WHERE {
+ ?novel a lib:Novel ; lib:title ?title ; lib:locatedOn ?shelf .
+ ?shelf lib:belongsToLibrary lib:KKULibrary .
+} ORDER BY ?novel

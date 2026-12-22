@@ -1,0 +1,7 @@
+# CQ3: ตำราภาษาอังกฤษที่พิมพ์ตั้งแต่ปี 2009 และห้องสมุดมีมากกว่า 1 เล่ม มีอะไรบ้าง
+# ประเภท: Multiple Conditions
+PREFIX lib: <http://example.org/kku/g02/library#>
+SELECT ?book ?year ?copies WHERE {
+ ?book a lib:Textbook ; lib:language "en" ; lib:publicationYear ?year ; lib:numberOfCopies ?copies ; lib:locatedOn ?shelf .
+ ?shelf lib:belongsToLibrary lib:KKULibrary . FILTER(?year >= 2009 && ?copies > 1)
+} ORDER BY ?year ?book

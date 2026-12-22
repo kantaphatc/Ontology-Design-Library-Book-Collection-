@@ -1,0 +1,163 @@
+# FPJ_G02 Library & Book Collection Ontology — ข้อมูล instance
+# ข้อมูลหนังสือ ผู้แต่ง สำนักพิมพ์ และวารสาร อ้างอิงข้อมูลจริง
+# รหัสชั้นวาง ชั้นของอาคาร โซน เลขเรียกหนังสือ จำนวนเล่ม และเวลาเปิดบริการ เป็นค่าที่กลุ่มกำหนดขึ้นเพื่อทดสอบ
+# ข้อมูลที่ระบบอนุมานได้ (hasWritten, hasLaterEdition, issueOf, hasCoAuthor ทิศกลับ) ไม่ได้กรอกไว้ในไฟล์นี้
+@prefix lib: <http://example.org/kku/g02/library#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+lib:CACM a lib:Journal ;
+    lib:classificationCode "005.1" ;
+    lib:editedBy lib:JamesLarus ;
+    lib:frequency "รายเดือน" ;
+    lib:hasIssue lib:CACMVol67No1,
+        lib:CACMVol67No2 ;
+    lib:issn "0001-0782" ;
+    lib:language "en" ;
+    lib:locatedOn lib:ShelfJ1 ;
+    lib:publishedBy lib:ACM ;
+    lib:startYear 1958 ;
+    lib:title "Communications of the ACM" .
+
+lib:IntroToAlgorithms4e a lib:Textbook ;
+    lib:callNumber "005.1 C813i 2022" ;
+    lib:classificationCode "005.1" ;
+    lib:editionNumber 4 ;
+    lib:hasEarlierEdition lib:IntroToAlgorithms3e ;
+    lib:isbn "9780262046305" ;
+    lib:language "en" ;
+    lib:locatedOn lib:ShelfA1 ;
+    lib:numberOfCopies 5 ;
+    lib:pageCount 1312 ;
+    lib:publicationYear 2022 ;
+    lib:publishedBy lib:MITPress ;
+    lib:title "Introduction to Algorithms" ;
+    lib:writtenBy lib:CharlesLeiserson,
+        lib:ThomasCormen .
+
+lib:LittlePrinceThai a lib:Novel,
+        lib:TranslatedBook ;
+    lib:callNumber "843 S136L" ;
+    lib:classificationCode "843" ;
+    lib:language "th" ;
+    lib:locatedOn lib:ShelfB1 ;
+    lib:numberOfCopies 4 ;
+    lib:publishedBy lib:ButterflyPublishing ;
+    lib:title "เจ้าชายน้อย" ;
+    lib:translatedBy lib:AmphanOtrakul .
+
+lib:AmphanOtrakul a lib:Translator ;
+    lib:birthYear 1950 ;
+    lib:fullName "อำพรรณ โอตระกูล" ;
+    lib:nationality "TH" .
+
+lib:ButterflyPublishing a lib:Publisher ;
+    lib:city "กรุงเทพมหานคร" ;
+    lib:country "TH" ;
+    lib:publisherName "สำนักพิมพ์ผีเสื้อ" .
+
+lib:CACMVol67No1 a lib:JournalIssue ;
+    lib:classificationCode "005.1" ;
+    lib:issueDate "2024-01-01"^^xsd:date ;
+    lib:issueNumber 1 ;
+    lib:language "en" ;
+    lib:locatedOn lib:ShelfJ1 ;
+    lib:numberOfCopies 1 ;
+    lib:publishedBy lib:ACM ;
+    lib:title "Communications of the ACM ปีที่ 67 ฉบับที่ 1" ;
+    lib:volume 67 .
+
+lib:CACMVol67No2 a lib:JournalIssue ;
+    lib:classificationCode "005.1" ;
+    lib:issueDate "2024-02-01"^^xsd:date ;
+    lib:issueNumber 2 ;
+    lib:language "en" ;
+    lib:locatedOn lib:ShelfJ1 ;
+    lib:numberOfCopies 1 ;
+    lib:publishedBy lib:ACM ;
+    lib:title "Communications of the ACM ปีที่ 67 ฉบับที่ 2" ;
+    lib:volume 67 .
+
+lib:IntroToAlgorithms2e a lib:Textbook ;
+    lib:callNumber "005.1 C813i 2001" ;
+    lib:classificationCode "005.1" ;
+    lib:editionNumber 2 ;
+    lib:isbn "9780262032933" ;
+    lib:language "en" ;
+    lib:locatedOn lib:ShelfA1 ;
+    lib:numberOfCopies 2 ;
+    lib:pageCount 1180 ;
+    lib:publicationYear 2001 ;
+    lib:publishedBy lib:MITPress ;
+    lib:title "Introduction to Algorithms" ;
+    lib:writtenBy lib:CharlesLeiserson,
+        lib:ThomasCormen .
+
+lib:IntroToAlgorithms3e a lib:Textbook ;
+    lib:callNumber "005.1 C813i 2009" ;
+    lib:classificationCode "005.1" ;
+    lib:editionNumber 3 ;
+    lib:hasEarlierEdition lib:IntroToAlgorithms2e ;
+    lib:isbn "9780262033848" ;
+    lib:language "en" ;
+    lib:locatedOn lib:ShelfA1 ;
+    lib:numberOfCopies 3 ;
+    lib:pageCount 1312 ;
+    lib:publicationYear 2009 ;
+    lib:publishedBy lib:MITPress ;
+    lib:title "Introduction to Algorithms" ;
+    lib:writtenBy lib:CharlesLeiserson,
+        lib:ThomasCormen .
+
+lib:JamesLarus a lib:Editor ;
+    lib:fullName "James R. Larus" ;
+    lib:nationality "US" .
+
+lib:ShelfB1 a lib:Shelf ;
+    lib:belongsToLibrary lib:KKULibrary ;
+    lib:floor 2 ;
+    lib:shelfCode "B1" ;
+    lib:zone "นวนิยายและวรรณกรรม" .
+
+lib:ACM a lib:Publisher ;
+    lib:city "New York" ;
+    lib:country "US" ;
+    lib:foundedYear 1947 ;
+    lib:publisherName "Association for Computing Machinery" ;
+    lib:website "https://www.acm.org/"^^xsd:anyURI .
+
+lib:KKULibrary a lib:Library ;
+    lib:address "123 ถนนมิตรภาพ ตำบลในเมือง อำเภอเมืองขอนแก่น จังหวัดขอนแก่น 40002" ;
+    lib:libraryName "สำนักหอสมุด มหาวิทยาลัยขอนแก่น" ;
+    lib:openingHours "จันทร์–ศุกร์ 08:30–20:00" ;
+    lib:phoneNumber "080-072-2554" .
+
+lib:MITPress a lib:Publisher ;
+    lib:city "Cambridge" ;
+    lib:country "US" ;
+    lib:foundedYear 1962 ;
+    lib:publisherName "The MIT Press" ;
+    lib:website "https://mitpress.mit.edu/"^^xsd:anyURI .
+
+lib:ShelfA1 a lib:Shelf ;
+    lib:belongsToLibrary lib:KKULibrary ;
+    lib:floor 3 ;
+    lib:shelfCode "A1" ;
+    lib:zone "หนังสือคอมพิวเตอร์" .
+
+lib:ShelfJ1 a lib:Shelf ;
+    lib:belongsToLibrary lib:KKULibrary ;
+    lib:floor 1 ;
+    lib:shelfCode "J1" ;
+    lib:zone "วารสาร" .
+
+lib:ThomasCormen a lib:Author ;
+    lib:birthYear 1956 ;
+    lib:fullName "Thomas H. Cormen" ;
+    lib:hasCoAuthor lib:CharlesLeiserson ;
+    lib:nationality "US" .
+
+lib:CharlesLeiserson a lib:Author ;
+    lib:birthYear 1953 ;
+    lib:fullName "Charles E. Leiserson" ;
+    lib:nationality "US" .
+

@@ -1,0 +1,410 @@
+# schema อยู่ใน graph tag:stardog:api:context:schema / instance อยู่ใน default graph
+@prefix lib: <http://example.org/kku/g02/library#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+{
+    lib:CACM a lib:Journal ;
+        lib:classificationCode "005.1" ;
+        lib:editedBy lib:JamesLarus ;
+        lib:frequency "รายเดือน" ;
+        lib:hasIssue lib:CACMVol67No1,
+            lib:CACMVol67No2 ;
+        lib:issn "0001-0782" ;
+        lib:language "en" ;
+        lib:locatedOn lib:ShelfJ1 ;
+        lib:publishedBy lib:ACM ;
+        lib:startYear 1958 ;
+        lib:title "Communications of the ACM" .
+
+    lib:IntroToAlgorithms4e a lib:Textbook ;
+        lib:callNumber "005.1 C813i 2022" ;
+        lib:classificationCode "005.1" ;
+        lib:editionNumber 4 ;
+        lib:hasEarlierEdition lib:IntroToAlgorithms3e ;
+        lib:isbn "9780262046305" ;
+        lib:language "en" ;
+        lib:locatedOn lib:ShelfA1 ;
+        lib:numberOfCopies 5 ;
+        lib:pageCount 1312 ;
+        lib:publicationYear 2022 ;
+        lib:publishedBy lib:MITPress ;
+        lib:title "Introduction to Algorithms" ;
+        lib:writtenBy lib:CharlesLeiserson,
+            lib:ThomasCormen .
+
+    lib:LittlePrinceThai a lib:Novel,
+            lib:TranslatedBook ;
+        lib:callNumber "843 S136L" ;
+        lib:classificationCode "843" ;
+        lib:language "th" ;
+        lib:locatedOn lib:ShelfB1 ;
+        lib:numberOfCopies 4 ;
+        lib:publishedBy lib:ButterflyPublishing ;
+        lib:title "เจ้าชายน้อย" ;
+        lib:translatedBy lib:AmphanOtrakul .
+
+    lib:AmphanOtrakul a lib:Translator ;
+        lib:birthYear 1950 ;
+        lib:fullName "อำพรรณ โอตระกูล" ;
+        lib:nationality "TH" .
+
+    lib:ButterflyPublishing a lib:Publisher ;
+        lib:city "กรุงเทพมหานคร" ;
+        lib:country "TH" ;
+        lib:publisherName "สำนักพิมพ์ผีเสื้อ" .
+
+    lib:CACMVol67No1 a lib:JournalIssue ;
+        lib:classificationCode "005.1" ;
+        lib:issueDate "2024-01-01"^^xsd:date ;
+        lib:issueNumber 1 ;
+        lib:language "en" ;
+        lib:locatedOn lib:ShelfJ1 ;
+        lib:numberOfCopies 1 ;
+        lib:publishedBy lib:ACM ;
+        lib:title "Communications of the ACM ปีที่ 67 ฉบับที่ 1" ;
+        lib:volume 67 .
+
+    lib:CACMVol67No2 a lib:JournalIssue ;
+        lib:classificationCode "005.1" ;
+        lib:issueDate "2024-02-01"^^xsd:date ;
+        lib:issueNumber 2 ;
+        lib:language "en" ;
+        lib:locatedOn lib:ShelfJ1 ;
+        lib:numberOfCopies 1 ;
+        lib:publishedBy lib:ACM ;
+        lib:title "Communications of the ACM ปีที่ 67 ฉบับที่ 2" ;
+        lib:volume 67 .
+
+    lib:IntroToAlgorithms2e a lib:Textbook ;
+        lib:callNumber "005.1 C813i 2001" ;
+        lib:classificationCode "005.1" ;
+        lib:editionNumber 2 ;
+        lib:isbn "9780262032933" ;
+        lib:language "en" ;
+        lib:locatedOn lib:ShelfA1 ;
+        lib:numberOfCopies 2 ;
+        lib:pageCount 1180 ;
+        lib:publicationYear 2001 ;
+        lib:publishedBy lib:MITPress ;
+        lib:title "Introduction to Algorithms" ;
+        lib:writtenBy lib:CharlesLeiserson,
+            lib:ThomasCormen .
+
+    lib:IntroToAlgorithms3e a lib:Textbook ;
+        lib:callNumber "005.1 C813i 2009" ;
+        lib:classificationCode "005.1" ;
+        lib:editionNumber 3 ;
+        lib:hasEarlierEdition lib:IntroToAlgorithms2e ;
+        lib:isbn "9780262033848" ;
+        lib:language "en" ;
+        lib:locatedOn lib:ShelfA1 ;
+        lib:numberOfCopies 3 ;
+        lib:pageCount 1312 ;
+        lib:publicationYear 2009 ;
+        lib:publishedBy lib:MITPress ;
+        lib:title "Introduction to Algorithms" ;
+        lib:writtenBy lib:CharlesLeiserson,
+            lib:ThomasCormen .
+
+    lib:JamesLarus a lib:Editor ;
+        lib:fullName "James R. Larus" ;
+        lib:nationality "US" .
+
+    lib:ShelfB1 a lib:Shelf ;
+        lib:belongsToLibrary lib:KKULibrary ;
+        lib:floor 2 ;
+        lib:shelfCode "B1" ;
+        lib:zone "นวนิยายและวรรณกรรม" .
+
+    lib:ACM a lib:Publisher ;
+        lib:city "New York" ;
+        lib:country "US" ;
+        lib:foundedYear 1947 ;
+        lib:publisherName "Association for Computing Machinery" ;
+        lib:website "https://www.acm.org/"^^xsd:anyURI .
+
+    lib:KKULibrary a lib:Library ;
+        lib:address "123 ถนนมิตรภาพ ตำบลในเมือง อำเภอเมืองขอนแก่น จังหวัดขอนแก่น 40002" ;
+        lib:libraryName "สำนักหอสมุด มหาวิทยาลัยขอนแก่น" ;
+        lib:openingHours "จันทร์–ศุกร์ 08:30–20:00" ;
+        lib:phoneNumber "080-072-2554" .
+
+    lib:MITPress a lib:Publisher ;
+        lib:city "Cambridge" ;
+        lib:country "US" ;
+        lib:foundedYear 1962 ;
+        lib:publisherName "The MIT Press" ;
+        lib:website "https://mitpress.mit.edu/"^^xsd:anyURI .
+
+    lib:ShelfA1 a lib:Shelf ;
+        lib:belongsToLibrary lib:KKULibrary ;
+        lib:floor 3 ;
+        lib:shelfCode "A1" ;
+        lib:zone "หนังสือคอมพิวเตอร์" .
+
+    lib:ShelfJ1 a lib:Shelf ;
+        lib:belongsToLibrary lib:KKULibrary ;
+        lib:floor 1 ;
+        lib:shelfCode "J1" ;
+        lib:zone "วารสาร" .
+
+    lib:ThomasCormen a lib:Author ;
+        lib:birthYear 1956 ;
+        lib:fullName "Thomas H. Cormen" ;
+        lib:hasCoAuthor lib:CharlesLeiserson ;
+        lib:nationality "US" .
+
+    lib:CharlesLeiserson a lib:Author ;
+        lib:birthYear 1953 ;
+        lib:fullName "Charles E. Leiserson" ;
+        lib:nationality "US" .
+}
+
+<tag:stardog:api:context:schema> {
+    <http://example.org/kku/g02/library> a owl:Ontology ;
+        rdfs:label "Library & Book Collection Ontology"@en .
+
+    lib:Dictionary a owl:Class ;
+        rdfs:label "พจนานุกรม"@th ;
+        rdfs:subClassOf lib:ReferenceBook .
+
+    lib:Encyclopedia a owl:Class ;
+        rdfs:label "สารานุกรม"@th ;
+        rdfs:subClassOf lib:ReferenceBook .
+
+    lib:address a owl:DatatypeProperty ;
+        rdfs:domain lib:Library ;
+        rdfs:range xsd:string .
+
+    lib:belongsToLibrary a owl:ObjectProperty ;
+        rdfs:domain lib:Shelf ;
+        rdfs:range lib:Library .
+
+    lib:birthYear a owl:DatatypeProperty ;
+        rdfs:domain lib:Person ;
+        rdfs:range xsd:integer .
+
+    lib:callNumber a owl:DatatypeProperty ;
+        rdfs:domain lib:Book ;
+        rdfs:range xsd:string .
+
+    lib:city a owl:DatatypeProperty ;
+        rdfs:domain lib:Publisher ;
+        rdfs:range xsd:string .
+
+    lib:classificationCode a owl:DatatypeProperty ;
+        rdfs:domain lib:Publication ;
+        rdfs:range xsd:string .
+
+    lib:country a owl:DatatypeProperty ;
+        rdfs:domain lib:Publisher ;
+        rdfs:range xsd:string .
+
+    lib:editedBy a owl:ObjectProperty ;
+        rdfs:domain lib:Journal ;
+        rdfs:range lib:Editor .
+
+    lib:editionNumber a owl:DatatypeProperty ;
+        rdfs:domain lib:Book ;
+        rdfs:range xsd:integer .
+
+    lib:floor a owl:DatatypeProperty ;
+        rdfs:domain lib:Shelf ;
+        rdfs:range xsd:integer .
+
+    lib:foundedYear a owl:DatatypeProperty ;
+        rdfs:domain lib:Publisher ;
+        rdfs:range xsd:integer .
+
+    lib:frequency a owl:DatatypeProperty ;
+        rdfs:domain lib:Journal ;
+        rdfs:range xsd:string .
+
+    lib:fullName a owl:DatatypeProperty ;
+        rdfs:domain lib:Person ;
+        rdfs:range xsd:string .
+
+    lib:hasCoAuthor a owl:ObjectProperty,
+            owl:SymmetricProperty ;
+        rdfs:domain lib:Author ;
+        rdfs:range lib:Author .
+
+    lib:hasEarlierEdition a owl:ObjectProperty,
+            owl:TransitiveProperty ;
+        rdfs:domain lib:Book ;
+        rdfs:range lib:Book ;
+        owl:inverseOf lib:hasLaterEdition .
+
+    lib:hasIssue a owl:ObjectProperty ;
+        rdfs:domain lib:Journal ;
+        rdfs:range lib:JournalIssue ;
+        owl:inverseOf lib:issueOf .
+
+    lib:isbn a owl:DatatypeProperty ;
+        rdfs:domain lib:Book ;
+        rdfs:range xsd:string .
+
+    lib:issn a owl:DatatypeProperty ;
+        rdfs:domain lib:Journal ;
+        rdfs:range xsd:string .
+
+    lib:issueDate a owl:DatatypeProperty ;
+        rdfs:domain lib:JournalIssue ;
+        rdfs:range xsd:date .
+
+    lib:issueNumber a owl:DatatypeProperty ;
+        rdfs:domain lib:JournalIssue ;
+        rdfs:range xsd:integer .
+
+    lib:language a owl:DatatypeProperty ;
+        rdfs:domain lib:Publication ;
+        rdfs:range xsd:string .
+
+    lib:libraryName a owl:DatatypeProperty ;
+        rdfs:domain lib:Library ;
+        rdfs:range xsd:string .
+
+    lib:locatedOn a owl:ObjectProperty ;
+        rdfs:domain lib:Publication ;
+        rdfs:range lib:Shelf .
+
+    lib:nationality a owl:DatatypeProperty ;
+        rdfs:domain lib:Person ;
+        rdfs:range xsd:string .
+
+    lib:numberOfCopies a owl:DatatypeProperty ;
+        rdfs:domain lib:Publication ;
+        rdfs:range xsd:integer .
+
+    lib:openingHours a owl:DatatypeProperty ;
+        rdfs:domain lib:Library ;
+        rdfs:range xsd:string .
+
+    lib:pageCount a owl:DatatypeProperty ;
+        rdfs:domain lib:Book ;
+        rdfs:range xsd:integer .
+
+    lib:penName a owl:DatatypeProperty ;
+        rdfs:domain lib:Author ;
+        rdfs:range xsd:string .
+
+    lib:phoneNumber a owl:DatatypeProperty ;
+        rdfs:domain lib:Library ;
+        rdfs:range xsd:string .
+
+    lib:publicationYear a owl:DatatypeProperty ;
+        rdfs:domain lib:Book ;
+        rdfs:range xsd:integer .
+
+    lib:publishedBy a owl:ObjectProperty ;
+        rdfs:domain lib:Publication ;
+        rdfs:range lib:Publisher .
+
+    lib:publisherName a owl:DatatypeProperty ;
+        rdfs:domain lib:Publisher ;
+        rdfs:range xsd:string .
+
+    lib:shelfCode a owl:DatatypeProperty ;
+        rdfs:domain lib:Shelf ;
+        rdfs:range xsd:string .
+
+    lib:startYear a owl:DatatypeProperty ;
+        rdfs:domain lib:Journal ;
+        rdfs:range xsd:integer .
+
+    lib:title a owl:DatatypeProperty ;
+        rdfs:domain lib:Publication ;
+        rdfs:range xsd:string .
+
+    lib:translatedBy a owl:ObjectProperty ;
+        rdfs:domain lib:Book ;
+        rdfs:range lib:Translator .
+
+    lib:volume a owl:DatatypeProperty ;
+        rdfs:domain lib:JournalIssue ;
+        rdfs:range xsd:integer .
+
+    lib:website a owl:DatatypeProperty ;
+        rdfs:domain lib:Publisher ;
+        rdfs:range xsd:anyURI .
+
+    lib:writtenBy a owl:ObjectProperty ;
+        rdfs:domain lib:Book ;
+        rdfs:range lib:Author ;
+        owl:inverseOf lib:hasWritten .
+
+    lib:zone a owl:DatatypeProperty ;
+        rdfs:domain lib:Shelf ;
+        rdfs:range xsd:string .
+
+    lib:Novel a owl:Class ;
+        rdfs:label "นวนิยาย"@th ;
+        rdfs:subClassOf lib:Book .
+
+    lib:TranslatedBook a owl:Class ;
+        rdfs:label "หนังสือแปล"@th ;
+        rdfs:subClassOf lib:Book .
+
+    lib:hasLaterEdition a owl:ObjectProperty,
+            owl:TransitiveProperty ;
+        rdfs:domain lib:Book ;
+        rdfs:range lib:Book .
+
+    lib:hasWritten a owl:ObjectProperty ;
+        rdfs:domain lib:Author ;
+        rdfs:range lib:Book .
+
+    lib:issueOf a owl:ObjectProperty ;
+        rdfs:domain lib:JournalIssue ;
+        rdfs:range lib:Journal .
+
+    lib:Editor a owl:Class ;
+        rdfs:label "บรรณาธิการ"@th ;
+        rdfs:subClassOf lib:Person .
+
+    lib:ReferenceBook a owl:Class ;
+        rdfs:label "หนังสืออ้างอิง"@th ;
+        rdfs:subClassOf lib:Book .
+
+    lib:Translator a owl:Class ;
+        rdfs:label "ผู้แปล"@th ;
+        rdfs:subClassOf lib:Person .
+
+    lib:Textbook a owl:Class ;
+        rdfs:label "ตำราเรียน"@th ;
+        rdfs:subClassOf lib:Book .
+
+    lib:Library a owl:Class ;
+        rdfs:label "ห้องสมุด"@th .
+
+    lib:Person a owl:Class ;
+        rdfs:label "บุคคล"@th .
+
+    lib:Author a owl:Class ;
+        rdfs:label "ผู้แต่ง"@th ;
+        rdfs:subClassOf lib:Person .
+
+    lib:Journal a owl:Class ;
+        rdfs:label "วารสาร"@th ;
+        rdfs:subClassOf lib:Publication .
+
+    lib:JournalIssue a owl:Class ;
+        rdfs:label "ฉบับวารสาร"@th ;
+        rdfs:subClassOf lib:Publication .
+
+    lib:Shelf a owl:Class ;
+        rdfs:label "ชั้นวาง"@th .
+
+    lib:Publication a owl:Class ;
+        rdfs:label "สิ่งพิมพ์"@th .
+
+    lib:Publisher a owl:Class ;
+        rdfs:label "สำนักพิมพ์"@th .
+
+    lib:Book a owl:Class ;
+        rdfs:label "หนังสือ"@th ;
+        rdfs:subClassOf lib:Publication .
+}
+

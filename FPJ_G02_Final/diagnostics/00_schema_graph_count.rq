@@ -1,0 +1,2 @@
+# นับ triple ใน schema graph (ควรได้ 183)
+SELECT (COUNT(*) AS ?schemaTriples) WHERE { GRAPH <tag:stardog:api:context:schema> { ?s ?p ?o } }
